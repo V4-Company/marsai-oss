@@ -98,3 +98,7 @@ claude plugin details <name>@marsai-oss     # the component appears in the inven
 ## Releases
 
 One version covers all public plugins, the installer and the marketplace. People receive an update only when that string changes, so a change they should receive comes with `node scripts/version.mjs bump <version>` and its entry in `CHANGELOG.md`, in the same pull request. Merging it is the release. Details: [docs/RELEASING.md](docs/RELEASING.md).
+
+## Working rules
+
+- Do not write documentation unless the user explicitly asks for it.
